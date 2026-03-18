@@ -1,28 +1,72 @@
-<h1 align="center">Hi 👋, I'm BOUKHAIRAT HIND</h1>
-<h3 align="center">A Passionate Cloud Developer 🇲🇦</h3>
+# Hey, I'm Hindou 👋
 
-- 🔭 I’m currently working on **CIoT Thesis**
+**IoT Dev turning network operations into AI-native workflows.**
 
-- 🌱 I’m currently learning **Automation**
+I come from telecom and network monitoring — the world of NOCs, SNMP polling, and 3 AM escalations. Now I'm building the bridge between that operational expertise and AI, using the **Model Context Protocol (MCP)** to give AI agents real access to infrastructure data.
 
-- 👯 I’m looking to collaborate on **Projects**
+My bet: the next generation of network operations won't be dashboards. It'll be conversations.
 
-- 💬 Ask me about **IOT/Cloud**
+---
 
-- 📫 How to reach me **hind.boukhairat@gmail.com**
+### 🔧 What I'm Building
 
-- ⚡ Fun fact **Chess and Cards player**
+I'm developing a portfolio of interconnected AIOps projects — each one an MCP server that the next one consumes:
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/hind boukhairat" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="hind boukhairat" height="30" width="40" /></a>
+| # | Project | What It Does | Stack |
+|---|---------|-------------|-------|
+| 1 | **[NetPulse](https://github.com/YOUR_USERNAME/netpulse)** | MCP server for AI-powered network monitoring | Python · FastMCP · Prometheus · Grafana · Docker |
+| 2 | **NetSense** *(coming soon)* | ML anomaly detection on network metrics | Scikit-learn · Redis Streams · Jupyter |
+| 3 | **NetCorr** *(coming soon)* | Alert correlation engine | NetworkX · TF-IDF · Temporal grouping |
+| 4 | **NetCrew** *(coming soon)* | Multi-agent autonomous NOC | LangGraph · OpenTelemetry |
+| 5 | **NetMCP Toolkit** *(coming soon)* | Open-source MCP abstractions for network ops | PyPI · MkDocs |
+
+> The arc: raw data → intelligent detection → correlated incidents → autonomous remediation → community toolkit.
+
+---
+
+### 🧠 What I Know
+
+```text
+Network Ops        ██████████████████░░  Good — 2+ years in telecom monitoring & incident management
+MCP Protocol       ████████████████████  Certified — Intro + Advanced (Anthropic/Skilljar)
+AI/ML              ████████████████████  Deep — Ex researcher in Cognitive Radios using AI
+Python             ████████████████░░░░  Strong — async, Pydantic, FastMCP, pytest
+AI/ML for Ops      ██████████████░░░░░░  Growing — anomaly detection, agent orchestration
+DevOps             ████████████░░░░░░░░  Good — Docker, Prometheus, Grafana, CI/CD
+```
+
+---
+
+### 🎓 Certifications
+
+- ✅ **MCP Introduction** — Anthropic / Skilljar
+- ✅ **MCP Advanced Topics** — Anthropic / Skilljar
+
+These aren't checkboxes — they're the foundation for every MCP server I build. I understand Resources vs. Tools vs. Prompts at a protocol level, not just an API level.
+
+---
+
+### 🎯 Where I'm Headed
+
+**AIOps Engineer** · **AI Integration Engineer**
+
+I'm looking for roles where network/infrastructure domain knowledge meets AI protocol engineering. The rare hybrid: someone who's *been in the NOC* and can *build the AI tools that replace the dashboard tab-switching*.
+
+---
+
+### 💡 My Philosophy
+
+I call it **horizontal improvement** — growing simultaneously across career, creativity, fitness, and mind. Tech is one axis. It's not the only one.
+
+---
+
+### 📫 Let's Connect
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/hind-boukhairat-b48010121/)
+- 📧 [Email](mailto:hind.boukhairat@gmail.com)
+
+---
+
+<p align="center">
+  <i>"Instead of logging into 5 tools, you ask Claude one question and get a grounded answer."</i>
 </p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://cassandra.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_cassandra/apache_cassandra-icon.svg" alt="cassandra" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://hadoop.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_hadoop/apache_hadoop-icon.svg" alt="hadoop" width="40" height="40"/> </a> <a href="https://hive.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_hive/apache_hive-icon.svg" alt="hive" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://www.sketch.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sketchapp/sketchapp-icon.svg" alt="sketch" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
-
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=hind77&show_icons=true&locale=en&layout=compact" alt="hind77" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=hind77&" alt="hind77" /></p>
-
-
