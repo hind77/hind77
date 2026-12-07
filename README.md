@@ -15,7 +15,7 @@ I'm developing a portfolio of interconnected AIOps projects — each one an MCP 
 | # | Project | What It Does | Stack |
 |---|---------|-------------|-------|
 | 1 | **[NetPulse](https://github.com/YOUR_USERNAME/netpulse)** | MCP server for AI-powered network monitoring | Python · FastMCP · Prometheus · Grafana · Docker |
-| 2 | **Google ADK projects ** *(ongoing private mode curretly)* | RAG, MCP. A2A |
+| 2 | **Google ADK projects ** *(ongoing private mode curretly)* | RAG. MCP. A2A | Google ADK.Chromadb
 
 
 > The arc: raw data → intelligent detection → correlated incidents → autonomous remediation → community toolkit.
