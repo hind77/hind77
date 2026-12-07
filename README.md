@@ -15,10 +15,8 @@ I'm developing a portfolio of interconnected AIOps projects — each one an MCP 
 | # | Project | What It Does | Stack |
 |---|---------|-------------|-------|
 | 1 | **[NetPulse](https://github.com/YOUR_USERNAME/netpulse)** | MCP server for AI-powered network monitoring | Python · FastMCP · Prometheus · Grafana · Docker |
-| 2 | **NetSense** *(coming soon)* | ML anomaly detection on network metrics | Scikit-learn · Redis Streams · Jupyter |
-| 3 | **NetCorr** *(coming soon)* | Alert correlation engine | NetworkX · TF-IDF · Temporal grouping |
-| 4 | **NetCrew** *(coming soon)* | Multi-agent autonomous NOC | LangGraph · OpenTelemetry |
-| 5 | **NetMCP Toolkit** *(coming soon)* | Open-source MCP abstractions for network ops | PyPI · MkDocs |
+| 2 | **Google ADK projects ** *(ongoing private mode curretly)* | RAG, MCP. A2A |
+
 
 > The arc: raw data → intelligent detection → correlated incidents → autonomous remediation → community toolkit.
 
