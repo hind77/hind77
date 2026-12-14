@@ -64,8 +64,4 @@ I call it **horizontal improvement** — growing simultaneously across career, c
 - 💼 [LinkedIn](https://www.linkedin.com/in/hind-boukhairat-b48010121/)
 - 📧 [Email](mailto:hind.boukhairat@gmail.com)
 
----
 
-<p align="center">
-  <i>"Instead of logging into 5 tools, you ask Claude one question and get a grounded answer."</i>
-</p>
